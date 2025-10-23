@@ -1,0 +1,5 @@
+Este proyecto demuestra el uso básico de Git y GitHub.
+Incluye:
+- index.html (página de bienvenida)
+- about.txt (descripción)
+- ramas y pull requests
